@@ -1,0 +1,12 @@
+order_id,region,order_date,amount,amount_flag,customer_id
+1001,NCR,2026-01-15,1200.0,,C01
+1002,NCR,2026-01-20,1200.0,,C02
+1003,NCR,2026-01-22,1200.0,,C03
+1004,Calabarzon,,,,C04
+1005,Calabarzon,2026-02-03,,suspected typo,C05
+1006,Central Luzon,2026-02-10,850.0,,C06
+1007,Central Luzon,2026-02-14,2050.0,,C07
+1008,Calabarzon,2026-02-20,975.0,,C08
+1009,NCR,2026-03-02,1500.0,,C09
+1010,Central Luzon,2026-03-09,,,C10
+1011,NCR,2026-03-15,1300.0,,C11
